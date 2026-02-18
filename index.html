@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brazilian Caribbean</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.button {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 24px;
+    background: #00a8a8;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.section {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.map {
+    width: 100%;
+    height: 500px;
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+}
+
+footer {
+    background: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div><strong>Brazilian Caribbean</strong></div>
+<nav>
+<a href="#">Map</a>
+<a href="#">AI Planner</a>
+<a href="#">Beaches</a>
+<a href="#">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Brazilian Caribbean</h1>
+<p>Where Nature Is Still Real</p>
+<p>Over 2,000 beaches in one preserved tropical bay</p>
+<a class="button">Explore the Map</a>
+<a class="button">Plan Your Trip</a>
+</div>
+</section>
+
+<section class="section">
+<h2>A Unique Coastal Ecosystem</h2>
+<div class="stats">
+<div class="stat">2,000+ Beaches</div>
+<div class="stat">365 Islands</div>
+<div class="stat">Protected Rainforest</div>
+<div class="stat">Real Navigation Data</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Interactive Beach Atlas</h2>
+<div class="map">
+<section class="section">
+<h2>Interactive Beach Atlas</h2>
+
+<iframe
+width="100%"
+height="500"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://www.google.com/maps?q=Ilha+Grande,+Angra+dos+Reis&output=embed">
+</iframe>
+
+</section>
+
+</div>
+</section>
+
+<section class="section">
+<h2>AI Trip Planner</h2>
+<p>Tell us your travel style and get a personalized itinerary instantly.</p>
+<a class="button">Start Planning</a>
+</section>
+
+<section class="section">
+<h2>Featured Beaches</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<h3>Lopes Mendes</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519046904884-53103b34b206">
+<h3>Praia do Aventureiro</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21">
+<h3>Dois Rios</h3>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>How to Get There</h2>
+<p>Access by boat from mainland coastal towns near Rio de Janeiro.</p>
+</section>
+
+<section class="section">
+<h2>Experiences</h2>
+<p>Island hopping • Snorkeling • Hiking • Remote beaches • Cultural villages</p>
+</section>
+
+<section class="section">
+<h2>Get Travel Updates</h2>
+<input type="email" placeholder="Enter your email" style="padding:12px; width:250px;">
+<br><br>
+<a class="button">Subscribe</a>
+</section>
+
+<footer>
+Brazilian Caribbean — All rights reserved
+</footer>
+
+</body>
+</html>
+
